@@ -1,0 +1,30 @@
+[
+  {
+    "id": "1",
+    "title": "The Name of The Wind",
+    "author": "Patrick Roftfuss",
+    "rating": 5,
+    "summary": "Clearing cache and forcing full-reload to ensure TypeScript is compiled with updated config values"
+  },
+  {
+    "id": "2",
+    "title": "The Final Empire",
+    "author": "Brandon Sandeson",
+    "rating": 6,
+    "summary": "Clearing cache and forcing full-reload to ensure TypeScript is compiled with updated config values"
+  },
+  {
+    "id": "3",
+    "title": "The Blade Itself",
+    "author": "Abert Brombie",
+    "rating": 7,
+    "summary": "Clearing cache and forcing full-reload to ensure TypeScript is compiled with updated config values"
+  },
+  {
+    "id": "4",
+    "title": "The Will of The Many",
+    "author": "James Islington",
+    "rating": 8,
+    "summary": "Clearing cache and forcing full-reload to ensure TypeScript is compiled with updated config values"
+  }
+]
